@@ -36,15 +36,6 @@ Run the tests with `flutter test`.
 
 ## Screenshots
 
-### Exam list (past exams in grey, upcoming in blue)
-
-![Exam list - past exams](screenshots/exam_list.png)
-![Exam list - upcoming exams](screenshots/exam_list_upcoming.png)
-
-### Past exam details
-
-![Past exam](screenshots/past_exam.png)
-
-### Upcoming exam details
-
-![Upcoming exam](screenshots/upcoming_exam.png)
+| Exam list | Past exam | Upcoming exam |
+|---|---|---|
+| ![Exam list](screenshots/exam_list.png) | ![Past exam](screenshots/past_exam.png) | ![Upcoming exam](screenshots/upcoming_exam.png) |
