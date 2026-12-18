@@ -38,4 +38,4 @@ Run the tests with `flutter test`.
 
 | Exam list | Past exam | Upcoming exam |
 |---|---|---|
-| ![Exam list](screenshots/exam_list.png) | ![Past exam](screenshots/past_exam.png) | ![Upcoming exam](screenshots/upcoming_exam.png) |
+| ![Exam list](screenshots/lista.png) | ![Past exam](screenshots/pominat.png) | ![Upcoming exam](screenshots/pretstoi.png) |
